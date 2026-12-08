@@ -1,0 +1,176 @@
+{
+  "information": {
+    "author": "Steve J. Lofuuzi",
+    "lang_short": "zh-TW",
+    "lang_long": "正體中文 (台灣)"
+  },
+  "content": {
+    "global": {
+      "confirm_button": "確定",
+      "cancel_button": "取消",
+      "close_button": "關閉",
+      "error": "錯誤",
+      "previous_text": "上一步",
+      "next_text": "下一步",
+      "confirm_save": "是否要儲存此紀錄？",
+      "confirm": "確認",
+      "information": "資訊",
+      "restart_software_text": "請重新啟動軟體以套用變更。",
+      "load_macro_settings": "是否一併匯入巨集設定？"
+    },
+    "new_version": {
+      "title": "軟體更新",
+      "sub_text_1": "新版本",
+      "sub_text_2": "已推出！",
+      "sub_text_3": "現在要下載嗎？",
+      "ignore_button": "略過",
+      "remind_later_button": "稍後提醒",
+      "download_button": "下載更新"
+    },
+    "file_menu": {
+      "file_text": "檔案",
+      "new_text": "開新檔案",
+      "load_text": "開啟舊檔",
+      "save_text": "儲存檔案",
+      "save_as_text": "另存新檔"
+    },
+    "options_menu": {
+      "options_text": "選項",
+      "playback_menu": {
+        "playback_text": "播放",
+        "speed_text": "速度",
+        "speed_settings": {
+          "title": "速度設定",
+          "sub_text": "設定速度（0.1 至 10）",
+          "error_new_value": "速度值必須介於 0.1 至 10 之間！"
+        },
+        "repeat_text": "重複",
+        "repeat_settings": {
+          "title": "重複設定",
+          "infinite_repeat": "無限循環？",
+          "sub_text": "設定重複播放次數",
+          "error_new_value": "播放次數必須大於或等於 1！"
+        },
+        "for_text": "持續時間",
+        "for_settings": {
+          "title": "持續時間設定"
+        },
+        "interval_text": "間隔",
+        "interval_settings": {
+          "title": "間隔設定"
+        },
+        "for_interval_settings": {
+          "hours_text": "小時",
+          "minutes_text": "分鐘",
+          "seconds_text": "秒",
+          "error_new_value_multiple": "輸入錯誤",
+          "error_new_value_single": "輸入錯誤"
+        },
+        "scheduled_text": "排程",
+        "scheduled_settings": {
+          "title": "排程設定"
+        },
+        "delay_text": "延遲",
+        "delay_settings": {
+          "title": "延遲設定",
+          "sub_text": "輸入每次重複播放之間的延遲時間",
+          "error_new_value": "延遲時間必須大於 0。"
+        }
+      },
+      "recordings_menu": {
+        "recordings_text": "錄製項目",
+        "mouse_movement_text": "滑鼠移動",
+        "mouse_click_text": "滑鼠點擊",
+        "keyboard_text": "鍵盤輸入",
+        "show_events_statut": "在狀態列顯示事件"
+      },
+      "json_compact": "精簡格式巨集資料",
+      "settings_menu": {
+        "settings_text": "設定",
+        "always_import_macro_settings": "一律匯入巨集設定",
+        "lang_text": "語言",
+        "lang_settings": {
+          "title": "語言設定",
+          "sub_text": "選擇語言"
+        },
+        "hotkeys_text": "快速鍵",
+        "hotkeys_settings": {
+          "title": "快速鍵設定",
+          "start_record_text": "開始錄製",
+          "stop_record_text": "停止錄製",
+          "start_playback_text": "開始播放",
+          "stop_playback_text": "停止播放",
+          "clear_text": "清除",
+          "please_key_text": "請按下按鍵",
+          "error_hotkeys": "開始與停止錄製不能設為同一按鍵"
+        },
+        "minimization_text": "最小化",
+        "minimization_toast": "PyMacroRecord 已最小化",
+        "minimization_menu": {
+          "minimization_when_playing_text": "播放時最小化",
+          "minimization_when_recording_text": "錄製時最小化"
+        },
+        "after_playback_text": "播放後動作",
+        "after_playback_settings": {
+          "when_playback_complete_text": "播放完成後",
+          "title": "播放後動作設定",
+          "sub_text": "播放完成後",
+          "idle": "不執行任何動作",
+          "quit_software": "結束軟體",
+          "standby": "待命",
+          "log_off_computer": "登出",
+          "turn_off_computer": "關機",
+          "restart computer": "重新啟動",
+          "hibernate_if_enabled": "休眠（需先啟用）"
+        }
+      },
+      "others_menu": {
+        "others_text": "其他",
+        "check_update_text": "檢查更新",
+        "reset_settings_text": "重設所有設定",
+        "reset_settings_confirmation": "確定要重設所有設定嗎？",
+        "fixed_timestamp_text": "固定時間戳記",
+        "fixed_timestamp_settings": {
+          "title": "固定時間戳記設定",
+          "sub_text": "輸入固定時間戳記"
+        }
+      }
+    },
+    "help_menu": {
+      "help_text": "說明",
+      "tutorial_text": "教學",
+      "about_text": "關於",
+      "website_text": "官方網站",
+      "about_settings": {
+        "title": "關於",
+        "publisher_text": "發行者",
+        "version_text": "版本",
+        "license_text": "授權條款",
+        "version_check_update_text": {
+          "checking": "正在檢查...",
+          "up_to_date": "（已是最新版本）",
+          "outdated": "版本過舊",
+          "disabled": "已停用自動更新",
+          "failed": "無法取得更新資訊"
+        }
+      }
+    },
+    "others_menu": {
+      "others_text": "其他",
+      "donors_text": "贊助者",
+      "donors_settings": {
+        "title": "贊助者",
+        "sub_text": "所有贊助者",
+        "load_donors": "正在載入贊助者名單...",
+        "want_be_donor": "想成為贊助者嗎？點此前往！",
+        "cant_get_donors": "無法取得贊助者名單 :("
+      },
+      "translators_text": "翻譯人員",
+      "translators_settings": {
+        "title": "翻譯人員",
+        "sub_text": "所有翻譯人員",
+        "page": "第 頁"
+      }
+    }
+  }
+}
