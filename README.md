@@ -39,6 +39,9 @@ Then, to stop the recording, you simply click on the black square.\
 To play a recording, you just need to click on the green play icon
 And to stop the playback, press the `f3` key (By default).
 
+# TUTORIAL(Text)
+**[English](TUTORIAL.md)** | **[中文](TUTORIAL_zhTW.md)**
+
 
 # Showcase
 
